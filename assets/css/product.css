@@ -1,0 +1,30 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.btn-dark {
+  border-radius: 30px;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+}
